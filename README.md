@@ -1,5 +1,5 @@
 # Ex07 Smiley Drawing using HTML5 Canvas
-## Date:
+## Date:3/12/26
 ## AIM:
 To design a web application to draw a smiley face using HTML5 Canvas and JavaScript.
 ## DESIGN STEPS:
@@ -22,10 +22,84 @@ Use CSS to create an attractive webpage and properly align the Canvas.
 Validate the HTML and CSS code and execute the web application in Localhost.
 
 ## PROGRAM
+```
+<html>
 
+<head>
+
+    <title>Angry Emoji Canvas</title>
+
+    <style>
+        body {
+            text-align: center;
+            font-family: Arial;
+            background-color:aquamarine;}
+
+        canvas {
+            border: 2px solid blue;
+            background-color: white;
+            margin-top: 20px;}
+    </style>
+
+</head>
+
+<body>
+
+    <h2>Angry Emoji Drawing</h2>
+    <canvas id="myCanvas" width="500" height="500">
+
+    </canvas>
+
+    <script>
+        var c = document.getElementById("myCanvas");
+        var ctx = c.getContext("2d");
+
+        
+        ctx.beginPath();
+        ctx.arc(230, 230, 100, 0, 2 * Math.PI);
+        ctx.fillStyle = "orangered";
+        ctx.fill();
+        ctx.lineWidth = 2;
+        ctx.strokeStyle = "black";
+        ctx.stroke();
+
+        ctx.beginPath();
+        ctx.arc(200, 200, 12, 0, 2 * Math.PI);
+        ctx.fillStyle = "black";
+        ctx.fill();
+
+        ctx.beginPath();
+        ctx.arc(260, 200, 12, 0, 2 * Math.PI);
+        ctx.fillStyle = "black";
+        ctx.fill();
+
+        ctx.beginPath();
+        ctx.lineWidth = 6;
+        
+        ctx.moveTo(220, 180);
+        ctx.lineTo(180,162);
+       
+        ctx.moveTo(280, 160);
+        ctx.lineTo(240,178);
+        ctx.stroke();
+
+        
+        ctx.beginPath();
+        ctx.lineWidth = 5;
+        ctx.arc(230, 290, 45, Math.PI, 2 * Math.PI);
+        ctx.stroke();
+
+    </script>
+
+</body>
+
+</html>
+
+```
 
 
 ## OUTPUT
+<img width="1920" height="1080" alt="Screenshot (69)" src="https://github.com/user-attachments/assets/13da294b-10a3-4d59-bd71-51949a834060" />
 
 
 
