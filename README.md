@@ -99,7 +99,8 @@ Validate the HTML and CSS code and execute the web application in Localhost.
 
 
 ## OUTPUT
-<img width="1920" height="1080" alt="Screenshot (69)" src="https://github.com/user-attachments/assets/13da294b-10a3-4d59-bd71-51949a834060" />
+<img width="1920" height="1080" alt="Screenshot (73)" src="https://github.com/user-attachments/assets/07e91c00-a986-4ad4-9c33-1d00d5009e37" />
+
 
 
 
